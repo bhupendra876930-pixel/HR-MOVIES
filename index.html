@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H.R. MOVIES</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#111;color:#fff}
+header{background:#000;padding:20px;position:sticky;top:0}
+.logo{color:#e50914;font-size:2rem;font-weight:bold}
+.hero{height:50vh;background:linear-gradient(to right,#000,#222);display:flex;align-items:center;padding:40px}
+.hero h1{font-size:3rem;color:#e50914}
+.hero p{margin-top:10px}
+.search{padding:20px;text-align:center}
+.search input{width:80%;max-width:600px;padding:12px;border-radius:8px;border:none}
+.section{padding:20px}
+.section h2{margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#1c1c1c;border-radius:10px;overflow:hidden;transition:.3s}
+.card:hover{transform:scale(1.03)}
+.card img{width:100%;display:block}
+.card h3{padding:10px}
+.card p{padding:0 10px 10px;color:#bbb}
+footer{text-align:center;padding:20px;background:#000;margin-top:20px}
+</style>
+<script>
+function searchMovies(){
+ let input=document.getElementById('search').value.toLowerCase();
+ let cards=document.querySelectorAll('.card');
+ cards.forEach(c=>{
+   let t=c.querySelector('h3').innerText.toLowerCase();
+   c.style.display=t.includes(input)?'block':'none';
+ });
+}
+</script>
+</head>
+<body>
+<header><div class="logo">H.R. MOVIES</div></header>
+
+<section class="hero">
+<div>
+<h1>Watch the Best Movies on H.R. MOVIES</h1>
+<p>Add your own movie files later by editing the movie cards.</p>
+</div>
+</section>
+
+<div class="search">
+<input id="search" onkeyup="searchMovies()" placeholder="Search movies...">
+</div>
+
+<section class="section">
+<h2>Trending Movies</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+1" alt="Movie 1">
+<h3>Movie 1</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+2" alt="Movie 2">
+<h3>Movie 2</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+3" alt="Movie 3">
+<h3>Movie 3</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+4" alt="Movie 4">
+<h3>Movie 4</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+5" alt="Movie 5">
+<h3>Movie 5</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+6" alt="Movie 6">
+<h3>Movie 6</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+7" alt="Movie 7">
+<h3>Movie 7</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+8" alt="Movie 8">
+<h3>Movie 8</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+9" alt="Movie 9">
+<h3>Movie 9</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+10" alt="Movie 10">
+<h3>Movie 10</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+11" alt="Movie 11">
+<h3>Movie 11</h3>
+<p>Sample movie card.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x450?text=Movie+12" alt="Movie 12">
+<h3>Movie 12</h3>
+<p>Sample movie card.</p>
+</div>
+</div>
+</section>
+<footer>© 2026 H.R. MOVIES</footer>
+</body>
+</html>
